@@ -1,0 +1,25 @@
+# Gevoelige bestanden – nooit committen
+*.key
+*.pfx
+*.pem
+*.cer
+*secret*
+*wachtwoord*
+*password*
+.env
+*.kdbx
+# Volledige configuratie-exporten (enkel opgeschoonde versies in Markdown)
+*.xml.bak
+*-backup.xml
+*.cfg.bak
+# Grote bestanden
+*.iso
+*.vhd
+*.vhdx
+*.avhdx
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
